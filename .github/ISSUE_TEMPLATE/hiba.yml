@@ -1,0 +1,11 @@
+name: Hiba
+description: Hibát találtam a saját alkalmazásomban
+labels: []
+body:
+  - type: textarea
+    id: leiras
+    attributes:
+      label: Mi a hiba?
+      description: Lépések, várt és tapasztalt viselkedés.
+    validations:
+      required: true
